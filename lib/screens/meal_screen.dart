@@ -33,7 +33,7 @@ title: Text(data["name"]),
                     children: [
                       Image.asset(mealsFilter[index].imageUrl),
                       SizedBox(width: 20,),
-                      Text(data["title"]),
+                      Text(data["name"]),
                     ],
                   )),
               ),
